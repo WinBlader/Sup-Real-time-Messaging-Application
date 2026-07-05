@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Keystore files
+*.jks
+*.keystore
+
+# Temporary
+*.tmp

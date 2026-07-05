@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "565384688737",
+    "firebase_url": "https://supapp-3287-default-rtdb.firebaseio.com",
+    "project_id": "supapp-3287",
+    "storage_bucket": "supapp-3287.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565384688737:android:e1f76c8befa4f52e9ca620",
+        "android_client_info": {
+          "package_name": "com.sup.sup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB277QOMMO2UGMVxjlVVOdsZUI9lsG7hs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
