@@ -170,41 +170,6 @@ app
 
 ---
 
-# 📸 Screenshots
-
-Add your screenshots inside the **screenshots/** folder.
-
-Example:
-
-```
-screenshots/
-│
-├── splash.png
-├── welcome.png
-├── registration.png
-├── home_light.png
-├── home_dark.png
-├── profile.png
-├── chat.png
-├── updates.png
-├── communities.png
-└── calls.png
-```
-
-Then display them like this:
-
-```md
-## Home Screen
-
-![Home](screenshots/home_light.png)
-
-## Dark Mode
-
-![Dark](screenshots/home_dark.png)
-```
-
----
-
 # 🚀 Getting Started
 
 ### Clone the repository
